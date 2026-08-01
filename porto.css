@@ -1,0 +1,292 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+html, body{
+  background-color: #DDCEB1;
+  font-family: Sans-Serif;
+  overflow-x: hidden;
+}
+
+img{
+  opacity: .9;
+}
+
+.bg-acep{
+    background-image: url('taufik.png');
+    box-shadow: inset #DDCEB1
+    0px -150px 700px -20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: arial;
+    background-color: #efc59da9;
+    font-family: Sans-Serif;
+    background-attachment: fixed;
+}
+
+nav{
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.bungkus-p{
+  background-color: #ece4d5;
+  border-radius: 15px;
+  justify-content: center;
+  margin: auto;
+  border: solid .1px;
+  margin-top: 15px;
+}
+
+.nama-ku{
+  padding: 10px 40px 10px 40px;
+  font-family: "Patrick Hand", cursive;
+  letter-spacing: 2px;
+  font-weight: 100;
+  position: sticky;
+  top: 0;
+}
+
+.jabatan{
+  display: flex;
+  font-size: 30px;
+  justify-content: space-between;
+  margin-top: 100px;
+  font-weight: 900;
+  padding: 15px;
+  opacity: .7;
+}
+
+.keseluruhan{
+  padding: 10px;
+  margin-top: 170px;
+  
+}
+
+.judul{
+  border: .1px solid white;
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(70px);
+  margin-left: 20px;
+  color: white;
+  font-family: "Patrick Hand";
+  letter-spacing: 2px;
+}
+
+.bungkus-penjelasan{
+  padding: 20px;
+}
+
+.penjelasan{
+  margin-top: 10px;
+  border: .1px solid white;
+  border-radius: 20px;
+  padding: 15px 20px 15px 20px;
+  backdrop-filter: blur(90px);
+  color: white;
+  font-weight:300;
+  letter-spacing: 1px;
+}
+
+.skill-saya{
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 20px;
+}
+
+.skill-ngoding{
+  margin: 0px 0px 0px 20px;
+}
+
+.bungkus-skill{
+  padding:10px;
+}
+
+.bungkus-html{
+background-color: #eaeaea;
+border-radius: 20px;
+display: flex;
+}
+
+.html{
+  width: 100px;
+}
+
+
+.fungsi{
+  padding-top: 10px;
+  font-family: "Poppins";
+  line-height: 20px;
+  font-weight: 350;
+}
+
+.bintang{
+  padding-bottom: 5px;
+}
+
+.wadah-foto{
+  position: relative;
+  width: 150px;
+  top: 20px;
+  transition: .5s;
+}
+
+.bungkus-hasil{
+  padding: 10px 50px;
+}
+
+.hasil{
+  text-align: center;
+  background-color: #ece4d5;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.wadah-foto .foto{
+  width: 100%;
+  height: auto;
+  display: block;
+  height: auto;
+  border-radius: 10px;
+}
+
+.wadah-foto::after{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 200px;
+  left: 0;
+  bottom: 0;
+  border-radius: 0px 0px 10px 10px;
+  background: linear-gradient(
+    to top,
+    black,
+    transparent
+);
+  z-index: 2;
+}
+
+.nama-foto{
+  transform: translateY(-110%);
+  margin-left: 5%;
+  font-weight: 800;
+  color: white ;
+  z-index: 4;
+  position: absolute;
+}
+
+.sekolah{
+  font-weight: 200;
+}
+
+.projekan-gw{
+  display: flex;
+  justify-content: space-around;
+  padding-bottom: 30px;
+}
+
+.bungkus-selain{
+  padding: 15px 10px 15px 0px;
+}
+
+.selain{
+  padding: 15px 15px 15px 10px;
+  background-color:#c4b59a;
+  border-radius: 0px 40px 40px 0px;
+  font-family: "Poppins";
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.bungkus-apk{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.apk{
+  width: 155px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 5px 3px 10px 2px black;
+}
+
+.bungkus-kata{
+  padding: 10px 50px;
+}
+
+.kata{
+  text-align: center;
+  background-color: #ece4d5;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+figure{
+  text-align: center;
+  font-family: "Patrick Hand";
+}
+
+.karya{
+  display: flex;
+  overflow-x: scroll;
+  gap: 15px;
+  padding: 5px 10px 20px 10px;
+  scroll-snap-type: x mandatory;
+}
+
+.poster{
+  width: 330px;
+  border-radius: 20px;
+  scroll-snap-align: center;
+}
+
+.video{
+  width: 250px;
+  border-radius: 20px;
+  scroll-snap-align: center;
+}
+
+
+.bungkus-IG{
+  padding: 10px 50px;
+}
+
+.IG{
+  text-align: center;
+  background-color: #ece4d5;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+
+.insta{
+  width: 155px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.masuk-IG{
+  color: black;
+  text-decoration: none;
+}
+
+.masuk-tik-tok{
+  color: black;
+  text-decoration: none;
+}
+
+.menuju{
+  display: flex;
+  justify-content: space-around;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  
+}
